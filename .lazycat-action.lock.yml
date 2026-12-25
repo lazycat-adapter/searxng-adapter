@@ -1,0 +1,25 @@
+version: 2
+source:
+    kind: oci
+    version: 2026.12.25
+    ref: docker.io/searxng/searxng:2026.12.25-f37dc91c1
+    revision: sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
+    tag: 2026.12.25-f37dc91c1
+    image: docker.io/searxng/searxng
+fingerprint: sha256:0ec3f20542eb95e2acb0349edcde3f4f89e7e9485f23e036b79a89b1d6097b18
+status: packaged
+images:
+    - id: searxng
+      source_ref: docker.io/searxng/searxng:2026.12.25-f37dc91c1@sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
+      source_digest: sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
+      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:d6f8db55a13e817a
+application:
+    package: xyz.mxue.searxng
+    version: 2026.12.25
+    lpk_sha256: 97de58ff5492af1d48c1d9eeea150a6d23544167241d497f9e0ae56b2581709f
+    changelog: |-
+        <!-- lang:zh -->
+        同步上游 Docker 镜像 `searxng/searxng:2026.12.25-f37dc91c1` 至懒猫商店版本 2026.12.25。
+        <!-- lang:en -->
+        Update upstream Docker image `searxng/searxng:2026.12.25-f37dc91c1` to LazyCat Store version 2026.12.25.
+packaged_at: 2026-12-25T11:49:05.975245066Z
