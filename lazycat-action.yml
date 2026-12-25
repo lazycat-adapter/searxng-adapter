@@ -1,0 +1,59 @@
+version: 2
+
+project:
+  root: .
+  build_config: lzc-build.yml
+  package_file: package.yml
+  output: dist/xyz.mxue.searxng.lpk
+  target_arch: amd64
+
+source:
+  kind: oci
+  image: docker.io/searxng/searxng
+  select:
+    strategy: semver-tag
+    channel: date
+    sort: semver
+    tag_regex: '^[0-9]{4}\.[0-9]{1,2}\.[0-9]{1,2}-[0-9a-f]{7,}$'
+    exclude_regex: '(?i)(test|alpha|beta|rc|dev|preview|canary|nightly)'
+    version_regex: '^(?P<version>(?P<year>[0-9]{4})\.(?P<month>[0-9]{1,2})\.(?P<day>[0-9]{1,2}))-[0-9a-f]{7,}$'
+    version_template: '{year}.{month}.{day}'
+
+changelog:
+  mode: command
+  command: |
+    printf '<!-- lang:zh -->\n同步上游 Docker 镜像 `searxng/searxng:%s` 至懒猫商店版本 %s。\n<!-- lang:en -->\nUpdate upstream Docker image `searxng/searxng:%s` to LazyCat Store version %s.\n' "$LAZYCAT_SOURCE_TAG" "$LAZYCAT_APPLICATION_VERSION" "$LAZYCAT_SOURCE_TAG" "$LAZYCAT_APPLICATION_VERSION"
+
+state:
+  file: .lazycat-action.lock.yml
+
+update:
+  strategy: publish
+  allow_downgrade: false
+
+build:
+  run_buildscript: false
+  compat_check: strict
+  prepare:
+    mode: passthrough
+
+images:
+  - id: searxng
+    target: service
+    service: searxng
+    source: docker.io/searxng/searxng
+    delivery:
+      mode: lazycat
+
+stores:
+  official:
+    enabled: true
+    skip_if_version_exists: true
+    continue_if_newer_version: true
+    create_if_missing: false
+    changelog_locales: [zh, en]
+    retry:
+      enabled: true
+      max_attempts: 5
+      initial_delay: 2s
+      max_delay: 30s
