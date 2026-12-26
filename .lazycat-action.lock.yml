@@ -1,28 +1,28 @@
 version: 2
 source:
     kind: oci
-    version: 2026.12.25
-    ref: docker.io/searxng/searxng:2026.12.25-f37dc91c1
-    revision: sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
-    tag: 2026.12.25-f37dc91c1
+    version: 2026.12.26
+    ref: docker.io/searxng/searxng:2026.12.26-b034a411c
+    revision: sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
+    tag: 2026.12.26-b034a411c
     image: docker.io/searxng/searxng
-fingerprint: sha256:0ec3f20542eb95e2acb0349edcde3f4f89e7e9485f23e036b79a89b1d6097b18
-status: submitted
+fingerprint: sha256:82607fe1d90bc8be92925dfad0bb2e3ecdebb1188d093a3850beaf7a2e320a8c
+status: packaged
 images:
     - id: searxng
-      source_ref: docker.io/searxng/searxng:2026.12.25-f37dc91c1@sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
-      source_digest: sha256:98470a368d1fecefbd31dae2bd795b33256f6ae83ac61845ad810d62c6bcf016
-      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:d6f8db55a13e817a
+      source_ref: docker.io/searxng/searxng:2026.12.26-b034a411c@sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
+      source_digest: sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
+      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:c2f22c6d468fe182
 application:
     package: xyz.mxue.searxng
-    version: 2026.12.25
-    lpk_sha256: 97de58ff5492af1d48c1d9eeea150a6d23544167241d497f9e0ae56b2581709f
+    version: 2026.12.26
+    lpk_sha256: 26dba2ae8060461cb69a31cfdba530dfd1c0757b723f43b54e0f4816e6a58c47
     changelog: |-
         <!-- lang:zh -->
-        同步上游 Docker 镜像 `searxng/searxng:2026.12.25-f37dc91c1` 至懒猫商店版本 2026.12.25。
+        同步上游 Docker 镜像 `searxng/searxng:2026.12.26-b034a411c` 至懒猫商店版本 2026.12.26。
         <!-- lang:en -->
-        Update upstream Docker image `searxng/searxng:2026.12.25-f37dc91c1` to LazyCat Store version 2026.12.25.
-packaged_at: 2026-12-25T11:49:05.975245066Z
+        Update upstream Docker image `searxng/searxng:2026.12.26-b034a411c` to LazyCat Store version 2026.12.26.
+packaged_at: 2026-12-26T11:16:49.112203352Z
 reviews:
     - id: 26273
       source:
