@@ -7,7 +7,7 @@ source:
     tag: 2026.12.26-b034a411c
     image: docker.io/searxng/searxng
 fingerprint: sha256:82607fe1d90bc8be92925dfad0bb2e3ecdebb1188d093a3850beaf7a2e320a8c
-status: packaged
+status: submitted
 images:
     - id: searxng
       source_ref: docker.io/searxng/searxng:2026.12.26-b034a411c@sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
@@ -39,3 +39,18 @@ reviews:
       created_at: 2026-12-25T11:49:23.377Z
       submitted_at: 2026-12-25T11:49:23.523660215Z
       checked_at: 2026-12-25T11:49:23.523660916Z
+    - id: 26358
+      source:
+        kind: oci
+        version: 2026.12.26
+        ref: docker.io/searxng/searxng:2026.12.26-b034a411c
+        revision: sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
+        tag: 2026.12.26-b034a411c
+        image: docker.io/searxng/searxng
+      fingerprint: sha256:82607fe1d90bc8be92925dfad0bb2e3ecdebb1188d093a3850beaf7a2e320a8c
+      application_version: 2026.12.26
+      lpk_sha256: 26dba2ae8060461cb69a31cfdba530dfd1c0757b723f43b54e0f4816e6a58c47
+      status: waiting
+      created_at: 2026-12-26T11:17:07.504Z
+      submitted_at: 2026-12-26T11:17:07.658709201Z
+      checked_at: 2026-12-26T11:17:07.658709902Z
