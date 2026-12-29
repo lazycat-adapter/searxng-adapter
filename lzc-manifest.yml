@@ -6,7 +6,7 @@ application:
 services:
   searxng:
     # 流水线 copy-image 后会改写为 registry.lazycat.cloud 官方引用
-    # upstream: docker.io/searxng/searxng:2026.12.26-b034a411c@sha256:847ee2d0e49d6d2815632eee2863f61ab86ee7c0acc324e36aa5aadb81041096
-    image: registry.lazycat.cloud/peter/searxng/searxng:c2f22c6d468fe182
+    # upstream: docker.io/searxng/searxng:2026.12.29-7ec38c4a1@sha256:5daa68a5ac2f0ca55ef39ec323b398a91c6883b1dfa9c9e63e8c3dd4618c43c7
+    image: registry.lazycat.cloud/peter/searxng/searxng:928101769d61aacb
     binds:
       - /lzcapp/var/searxng:/etc/searxng
