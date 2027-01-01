@@ -2,27 +2,27 @@ version: 2
 source:
     kind: oci
     version: 2027.1.1
-    ref: docker.io/searxng/searxng:2027.1.1-c9002a053
-    revision: sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
-    tag: 2027.1.1-c9002a053
+    ref: docker.io/searxng/searxng:2027.1.1-d2cb973ba
+    revision: sha256:f64a320d6b239a9be356fda8deee970cf6d682eb5985e6b9f9ad0f7bad91e37e
+    tag: 2027.1.1-d2cb973ba
     image: docker.io/searxng/searxng
-fingerprint: sha256:19684bfaceaa1a97999329a4400297bb23f6d486129c31ab5d74f736d8e71a90
-status: submitted
+fingerprint: sha256:d794e9a99e277932386c69bc7d74ff5af30e3791b7c79327e8d557cde3c2c5d5
+status: packaged
 images:
     - id: searxng
-      source_ref: docker.io/searxng/searxng:2027.1.1-c9002a053@sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
-      source_digest: sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
-      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:ce190726663d7a44
+      source_ref: docker.io/searxng/searxng:2027.1.1-d2cb973ba@sha256:f64a320d6b239a9be356fda8deee970cf6d682eb5985e6b9f9ad0f7bad91e37e
+      source_digest: sha256:f64a320d6b239a9be356fda8deee970cf6d682eb5985e6b9f9ad0f7bad91e37e
+      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:138d77301dfbec7c
 application:
     package: xyz.mxue.searxng
-    version: 2027.1.1
-    lpk_sha256: 2a212162ef2396164647dcb2516f9d6ad9745c8ceb11a55d63935dc00cdbd5dc
+    version: 2027.1.2
+    lpk_sha256: cbf20a158ed3bce6d9b25359e013a12d8d2a308bdfb4d490196973da8b691b42
     changelog: |-
         <!-- lang:zh -->
-        同步上游 Docker 镜像 `searxng/searxng:2027.1.1-c9002a053` 至懒猫商店版本 2027.1.1。
+        同步上游 Docker 镜像 `searxng/searxng:2027.1.1-d2cb973ba` 至懒猫商店版本 2027.1.2。
         <!-- lang:en -->
-        Update upstream Docker image `searxng/searxng:2027.1.1-c9002a053` to LazyCat Store version 2027.1.1.
-packaged_at: 2027-01-01T13:12:35.728136716Z
+        Update upstream Docker image `searxng/searxng:2027.1.1-d2cb973ba` to LazyCat Store version 2027.1.2.
+packaged_at: 2027-01-01T22:29:13.817779111Z
 reviews:
     - id: 26273
       source:
