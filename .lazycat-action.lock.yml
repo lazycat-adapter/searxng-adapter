@@ -1,28 +1,28 @@
 version: 2
 source:
     kind: oci
-    version: 2026.12.29
-    ref: docker.io/searxng/searxng:2026.12.29-7ec38c4a1
-    revision: sha256:5daa68a5ac2f0ca55ef39ec323b398a91c6883b1dfa9c9e63e8c3dd4618c43c7
-    tag: 2026.12.29-7ec38c4a1
+    version: 2027.1.1
+    ref: docker.io/searxng/searxng:2027.1.1-c9002a053
+    revision: sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
+    tag: 2027.1.1-c9002a053
     image: docker.io/searxng/searxng
-fingerprint: sha256:d5be0d9147e16df818b34b39e85e4387fe107458f6d98c77f6abf72394f046b6
-status: submitted
+fingerprint: sha256:19684bfaceaa1a97999329a4400297bb23f6d486129c31ab5d74f736d8e71a90
+status: packaged
 images:
     - id: searxng
-      source_ref: docker.io/searxng/searxng:2026.12.29-7ec38c4a1@sha256:5daa68a5ac2f0ca55ef39ec323b398a91c6883b1dfa9c9e63e8c3dd4618c43c7
-      source_digest: sha256:5daa68a5ac2f0ca55ef39ec323b398a91c6883b1dfa9c9e63e8c3dd4618c43c7
-      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:928101769d61aacb
+      source_ref: docker.io/searxng/searxng:2027.1.1-c9002a053@sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
+      source_digest: sha256:c62bff214376cccc31988e978bbf4a7696109abdfbacda2045715ec0f4e14574
+      runtime_ref: registry.lazycat.cloud/peter/searxng/searxng:ce190726663d7a44
 application:
     package: xyz.mxue.searxng
-    version: 2026.12.29
-    lpk_sha256: c9e9adab93113591edde9119c50b7ec2192f9dc5778cc59b6c318aa93ff54619
+    version: 2027.1.1
+    lpk_sha256: 2a212162ef2396164647dcb2516f9d6ad9745c8ceb11a55d63935dc00cdbd5dc
     changelog: |-
         <!-- lang:zh -->
-        同步上游 Docker 镜像 `searxng/searxng:2026.12.29-7ec38c4a1` 至懒猫商店版本 2026.12.29。
+        同步上游 Docker 镜像 `searxng/searxng:2027.1.1-c9002a053` 至懒猫商店版本 2027.1.1。
         <!-- lang:en -->
-        Update upstream Docker image `searxng/searxng:2026.12.29-7ec38c4a1` to LazyCat Store version 2026.12.29.
-packaged_at: 2026-12-29T13:03:45.23134464Z
+        Update upstream Docker image `searxng/searxng:2027.1.1-c9002a053` to LazyCat Store version 2027.1.1.
+packaged_at: 2027-01-01T13:12:35.728136716Z
 reviews:
     - id: 26273
       source:
